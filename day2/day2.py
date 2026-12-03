@@ -7,7 +7,6 @@ with open("day2_input") as f:
             if c == '\n': 
                 break
 
-            
             destination_index = s.index(c);
             if destination_index <= idx:
                 distance += destination_index + (len(s) - idx)
